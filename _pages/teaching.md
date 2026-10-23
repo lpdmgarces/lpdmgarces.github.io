@@ -9,9 +9,11 @@ author_profile: true
 
 ## Current Students
 
-### PhD Students
+### PhD/Higher Degree by Research Students
 
 - Abdullah Ibrahim Radwan, *PhD in Mathematical Sciences*, University of Technology Sydney, Sydney, Australia (co-supervision with Stephen Woodcock)
+
+- Damiru Ranasinghe, *MRes in Mathematical Sciences*, University of Technology Sydney, Sydney, Australia (co-supervision with Erik Schlogl)
 
 ## Completed Students
 
@@ -20,7 +22,7 @@ author_profile: true
 - Yuxin Zhou, *PhD in Risk and Actuarial Studies*, University of New South Wales, Sydney, Australia (co-supervision with Yang Shen, Michael Sherris, and Jonathan Ziveyi) (2024)
   - *Affine Mortality Models and Pooling Products for Longevity and Long-term Care Risk Management*
 
-### Bachelor's and Master's Degree Students
+### Undergraduate and Postgraduate Degree Students
 
 - Hayoung Lee, *Master of Data Science in Quantitative Finance*, University of Technology Sydney, Sydney, Australia (2025)
   - *Stochastic Forecast for the South Korean National Pension System*
@@ -58,8 +60,8 @@ author_profile: true
 
 ## University of Technology Sydney
 
-- 37008 Quantitative Portfolio Analysis (Summer 2023 to present)
-- 37009 Risk Management (Spring 2023 to present)
+- 37008 Quantitative Portfolio Analysis (Summer 2023 to Summer 2025)
+- 37009 Risk Management (Spring 2023 to Spring 2025)
 
 ## University of South Australia
 
