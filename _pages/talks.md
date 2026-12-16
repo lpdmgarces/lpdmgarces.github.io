@@ -7,6 +7,8 @@ author_profile: true
 
 ## Invited Presentations
 
+1. Optimal dividend, reinsurance, and capital injection for collaborating business lines under model uncertainty, *Workshop on Financial Mathematics and Stochastic Control*, University of Sydney, Sydney, Australia (December 2026)
+
 1. Variable annuities: a closer look at ratchets, hybrid contract designs, and taxation, *Institute of Insurance Studies*, Ulm University, Ulm, Germany (May 2024)
 
 1. A numerical approach to pricing exchange options under stochastic volatility and jump-diffusion dynamics, *Mathematical Finance and Stochastic Analysis Seminar*, Department of Mathematics, University of York, York, United Kingdom (July 2023)
