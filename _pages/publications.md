@@ -60,9 +60,6 @@ author_profile: true
 1. Optimal dividend, reinsurance, and capital injection for collaborating business lines under model uncertainty (2026) [[arXiv](https://arxiv.org/abs/2603.25350)]
      (with Tim J. Boonen and Engel John C. Dela Vega)
 
-1. Variable annuities: A closer look at ratchet guarantees, hybrid contract designs, and taxation (2025) [[arXiv](https://arxiv.org/abs/2507.07358)]
-     (with Jennifer Alonso-Garcia and Jonathan Ziveyi)
-
 1. Affine mortality models with jumps: parameter estimation and forecasting, *CEPAR Working Paper 2022/12* (2022) [[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4220454)]
     (with Jovana Kolar, Francesco Ungolo, and Michael Sherris)
 
